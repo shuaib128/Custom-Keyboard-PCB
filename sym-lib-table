@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "KLORlib") (type "KiCad") (uri "/Volumes/Storage/KiCard/KLOR-main/PCB/klor1_4/KLORlib.kicad_sym") (options "") (descr ""))
+)
